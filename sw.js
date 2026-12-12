@@ -1,6 +1,6 @@
 // オフライン用：アプリ本体とFirebaseのプログラムを端末に保存する
 // 中身を更新したら VERSION の数字を上げると、各端末が新しいものに入れ替わります
-const VERSION = "jfnavi-v9";
+const VERSION = "jfnavi-v10";
 const SHELL = ["./", "./index.html", "./app.js", "./styles.css", "./config.js", "./data.js", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png"];
 const FB = "https://www.gstatic.com/firebasejs/";
 
